@@ -453,9 +453,9 @@ Contributions are welcome. Open an issue to discuss a change, fork the
 repository, create a feature branch, and make sure the checks pass before
 opening a pull request:
 
-```bash
-.venv/Scripts/python.exe -m ruff check shorts_factory tests
-.venv/Scripts/python.exe -m pytest
+```powershell
+.\.venv\Scripts\python.exe -m ruff check shorts_factory tests
+.\.venv\Scripts\python.exe -m pytest
 ```
 
 Keep commits in Conventional Commits format (for example `feat: add ...`,

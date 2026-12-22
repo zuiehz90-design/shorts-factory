@@ -31,7 +31,7 @@ jobs:
         run: ruff check shorts_factory tests
 
       - name: Test
-        run: pytest
+        run: python -m pytest
 
   dashboard-build:
     runs-on: ubuntu-latest
