@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local runtime data and secrets
+data/
+secrets/
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Temporary dependency artifacts
+.wheels/
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/
+*.tsbuildinfo
+
+# Local agent/tooling state
+.freebuff/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
